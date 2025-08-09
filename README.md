@@ -42,6 +42,16 @@ There are some [ClickHouse](https://github.com/ClickHouse/ClickHouse) performanc
   - Requires significant resources
   - Large and time-consuming query set
 
+## Usage
+
+- Each dataset contains the following directories:
+  - `backup`: Original table DDLs and queries.
+  - `data+table`: Table DDLs for local and distributed tables in ClickHouse, as well as tools for table creation and data import.
+  - `README.md`: Instructions on how to generate data and query statements, for TPC-H and TPC-DS.
+- Use the methods described in `README.md` to obtain data and query statements.
+- Use the `table.sh` script in `data+table` to create tables in ClickHouse, and use the `data.sh` script to import data.
+- Use `run.py` to run tests and obtain results.
+
 ## References
 
 - [ClickBench](https://github.com/ClickHouse/ClickBench)
